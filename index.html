@@ -327,15 +327,13 @@
     }
     .hero-portrait-inner img {
       width: 100%;
-      aspect-ratio: 4 / 5;
       height: auto;
       display: block;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 28px 28px 0 0;
-      border: 1px solid rgba(215, 226, 234, 0.18);
-      border-bottom: 0;
-      filter: contrast(1.02) saturate(1.02);
+      object-fit: contain;
+      filter: contrast(1.04) saturate(1.05);
+      mix-blend-mode: lighten;
+      -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 56%, transparent 98%);
+      mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 56%, transparent 98%);
     }
 
     /* ===== METRICS STRIP ===== */
@@ -1079,7 +1077,7 @@
 
       <div class="hero-portrait-wrap" id="magnetWrap">
         <div class="hero-portrait-inner fade-in" id="magnetInner" style="--fade-y: 26px;" data-delay="260">
-          <img src="assets/kumar-prasanjeet-portrait.jpg" alt="Portrait of Kumar Prasanjeet" />
+          <img src="assets/kumar-prasanjeet-caricature.webp" alt="3D stylized caricature portrait of Kumar Prasanjeet" />
         </div>
       </div>
     </section>
