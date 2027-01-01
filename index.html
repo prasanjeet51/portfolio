@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Kumar Prasanjeet — Data Analyst + AI Automation</title>
   <meta name="description" content="Portfolio of Kumar Prasanjeet — Data Analyst + AI Automation. SQL, Python and Excel analysis, AI data quality, LLM evaluation, dashboards, and reporting workflow automation." />
   <link rel="canonical" href="https://kumar-prasanjeet.vercel.app/" />
@@ -26,6 +26,8 @@
       font-family: 'Kanit', sans-serif;
       scroll-behavior: smooth;
       overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
     body {
       background-color: #0C0C0C;
@@ -33,7 +35,9 @@
       font-family: 'Kanit', sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
     }
+    img { max-width: 100%; }
     a { text-decoration: none; color: inherit; }
     button { font-family: inherit; background: none; border: none; color: inherit; cursor: pointer; }
 
@@ -1029,6 +1033,184 @@
       .project-card-col1 img { height: 210px; border-radius: 32px; }
       .project-card-col2 img { height: 100%; min-height: 360px; border-radius: 32px; }
     }
+    /* ===== MOBILE: ANDROID + iPHONE ===== */
+    @media (max-width: 639px) {
+      .grain { inset: 0; opacity: 0.025; animation: none; }
+      .hero { min-height: 100svh; min-height: 100dvh; }
+      .hero-inner {
+        min-height: 100svh;
+        min-height: 100dvh;
+        padding-left: max(14px, env(safe-area-inset-left));
+        padding-right: max(14px, env(safe-area-inset-right));
+      }
+      .navbar {
+        flex-wrap: nowrap;
+        gap: 8px;
+        padding: calc(10px + env(safe-area-inset-top)) 2px 0;
+      }
+      .nav-brand { font-size: 0.92rem !important; flex-shrink: 0; }
+      .nav-links { gap: clamp(9px, 3.4vw, 16px); flex-wrap: nowrap; }
+      .navbar a { font-size: clamp(0.64rem, 2.9vw, 0.74rem); letter-spacing: 0.035em; min-height: 44px; }
+      .status-pill {
+        margin: 8px 2px 0;
+        max-width: 100%;
+        padding: 6px 11px;
+        font-size: clamp(0.56rem, 2.55vw, 0.64rem);
+        letter-spacing: 0.065em;
+        line-height: 1.25;
+      }
+      .status-dot { flex-shrink: 0; }
+      .hero-title-wrap { margin-top: 12px; padding: 0; }
+      .hero-title { font-size: clamp(2.25rem, 10.6vw, 3.4rem); letter-spacing: -0.035em; }
+      .hero-portrait-wrap {
+        width: min(66vw, 238px);
+        bottom: calc(178px + env(safe-area-inset-bottom));
+      }
+      .hero-bottom {
+        margin-top: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding: 0 0 calc(16px + env(safe-area-inset-bottom));
+        position: relative;
+        z-index: 3;
+      }
+      .hero-meta-block {
+        max-width: 100%;
+        padding: 11px 14px;
+        background: rgba(12, 12, 12, 0.72);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+      }
+      .hero-tagline { font-size: 0.92rem; }
+      .hero-submeta { font-size: 0.66rem; }
+      .hero-actions {
+        display: grid;
+        grid-template-columns: 1fr 1.35fr;
+        gap: 9px;
+        justify-content: stretch;
+      }
+      .hero-actions .hero-secondary-btn,
+      .hero-actions .contact-btn {
+        width: 100%;
+        min-height: 48px;
+        padding: 11px 10px;
+        font-size: 0.68rem;
+        letter-spacing: 0.055em;
+        text-align: center;
+      }
+      .hero-actions .contact-btn { grid-column: 1 / -1; }
+      .metrics-strip { padding: 22px 14px; }
+      .metrics-grid { gap: 18px 10px; }
+      .metric-val { font-size: 1.75rem; }
+      .metric-lbl { font-size: 0.62rem; line-height: 1.35; }
+      .marquee-section { padding: 48px 0 28px; }
+      .marquee-rows { gap: 10px; }
+      .marquee-row { gap: 10px; }
+      .marquee-tile { width: min(72vw, 260px); height: 160px; border-radius: 16px; }
+      .about-section { min-height: auto; padding: 68px 18px 76px; }
+      .about-content { gap: 34px; }
+      .about-inner { gap: 26px; }
+      .about-heading { font-size: clamp(3.4rem, 17vw, 5.2rem); }
+      .about-text { font-size: 1rem; line-height: 1.72; }
+      .profile-chips { gap: 8px; }
+      .profile-chip { padding: 7px 11px; font-size: 0.7rem; }
+      .services-section { padding: 68px 18px 88px; border-radius: 30px 30px 0 0; }
+      .services-heading { font-size: clamp(3.2rem, 16vw, 5rem); margin-bottom: 36px; }
+      .service-item { gap: 14px; padding: 22px 0; }
+      .service-item:hover { transform: none; }
+      .service-number { font-size: 2.35rem; }
+      .service-name { font-size: 1.02rem; line-height: 1.25; }
+      .service-desc { font-size: 0.92rem; line-height: 1.58; }
+      .stack-wrap { margin-top: 30px; padding-top: 24px; gap: 12px; }
+      .stack-card { padding: 18px; border-radius: 18px; }
+      .projects-section {
+        padding: 0 12px 64px;
+        border-radius: 30px 30px 0 0;
+        margin-top: -30px;
+      }
+      .projects-heading-wrap { padding: 58px 8px 36px; }
+      .projects-heading { font-size: clamp(3.2rem, 16vw, 5rem); }
+      .project-card-container {
+        min-height: auto;
+        position: relative;
+        top: auto;
+        margin-bottom: 22px;
+      }
+      .project-card { padding: 16px; gap: 16px; border-radius: 24px; transform: none !important; }
+      .project-card-meta { gap: 12px; }
+      .project-card-number { font-size: 2.45rem; }
+      .project-card-category { font-size: 0.68rem; letter-spacing: 0.1em; line-height: 1.35; }
+      .project-card-name { font-size: 1.18rem; }
+      .project-card-desc { font-size: 0.92rem; line-height: 1.55; }
+      .project-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+      .live-project-btn, .details-btn {
+        width: 100%;
+        min-height: 48px;
+        padding: 11px 8px;
+        font-size: 0.68rem;
+        letter-spacing: 0.055em;
+        text-align: center;
+      }
+      .project-card-images { gap: 12px; }
+      .project-card-col1 { gap: 12px; }
+      .project-card-col1 img { display: none; }
+      .project-stat-box { padding: 15px 16px; border-radius: 18px; }
+      .project-card-col2 img {
+        height: auto;
+        aspect-ratio: 16 / 10;
+        border-radius: 18px;
+      }
+      .contact-section { padding: 68px 16px calc(34px + env(safe-area-inset-bottom)); }
+      .contact-inner { gap: 22px; }
+      .contact-heading { font-size: clamp(2.7rem, 13.5vw, 4.2rem); }
+      .contact-sub { font-size: 0.98rem; }
+      .contact-actions { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 9px; }
+      .contact-actions .contact-btn { grid-column: 1 / -1; width: 100%; min-height: 50px; }
+      .social-pill { width: 100%; min-height: 48px; padding: 11px 8px; font-size: 0.68rem; letter-spacing: 0.055em; text-align: center; }
+      .footer-bar {
+        margin-top: 48px;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 7px;
+        line-height: 1.5;
+      }
+      .modal-backdrop {
+        align-items: flex-end;
+        padding: 10px 10px calc(10px + env(safe-area-inset-bottom));
+      }
+      .modal-card {
+        max-height: calc(100dvh - 20px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+        border-radius: 24px;
+        padding: 24px 18px calc(20px + env(safe-area-inset-bottom));
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+      }
+      .modal-close { top: 12px; right: 12px; width: 44px; height: 44px; }
+      .modal-title { font-size: 1.55rem; padding-right: 48px; }
+      .modal-actions { display: grid !important; grid-template-columns: 1fr; gap: 9px; }
+      .modal-actions .contact-btn, .modal-actions .social-pill { width: 100%; min-height: 50px; }
+      .toast {
+        bottom: calc(18px + env(safe-area-inset-bottom));
+        width: max-content;
+        max-width: calc(100vw - 32px);
+        text-align: center;
+      }
+    }
+    @media (max-width: 380px) {
+      .nav-links { gap: 8px; }
+      .navbar a { font-size: 0.62rem; }
+      .hero-title { font-size: 10.2vw; }
+      .hero-portrait-wrap { width: min(62vw, 218px); bottom: calc(186px + env(safe-area-inset-bottom)); }
+      .hero-actions { grid-template-columns: 1fr; }
+      .project-actions { grid-template-columns: 1fr; }
+      .contact-actions { grid-template-columns: 1fr; }
+      .contact-actions .contact-btn { grid-column: auto; }
+    }
+    @media (hover: none) and (pointer: coarse) {
+      .contact-btn:hover, .service-item:hover, .marquee-tile:hover img { transform: none; }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .grain, .status-dot { animation: none; }
@@ -1468,8 +1650,8 @@
         }
       }
 
-      // Sticky stacking project card scale
-      if (projectsSection && !reducedMotion) {
+      // Sticky stacking project card scale (desktop/tablet only)
+      if (projectsSection && !reducedMotion && window.innerWidth > 639) {
         const rect = projectsSection.getBoundingClientRect();
         const totalCards = PROJECTS.length;
         const denom = Math.max(1, projectsSection.scrollHeight - vh);
@@ -1503,7 +1685,7 @@
     // ===== MAGNET EFFECT ON 3D CARICATURE =====
     const magnetWrap = document.getElementById('magnetWrap');
     const magnetInner = document.getElementById('magnetInner');
-    if (!reducedMotion && magnetWrap && magnetInner) {
+    if (!reducedMotion && magnetWrap && magnetInner && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       window.addEventListener('mousemove', (e) => {
         const rect = magnetWrap.getBoundingClientRect();
         const cx = rect.left + rect.width / 2;
