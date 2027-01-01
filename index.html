@@ -635,6 +635,81 @@
       color: rgba(12, 12, 12, 0.72);
     }
 
+    /* ===== CERTIFICATIONS ===== */
+    .certifications-section {
+      background: #FFFFFF;
+      color: #0C0C0C;
+      padding: 0 20px 110px;
+      position: relative;
+      z-index: 4;
+    }
+    .certifications-inner { max-width: 1040px; margin: 0 auto; }
+    .certifications-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(12, 12, 12, 0.52);
+      margin-bottom: 12px;
+    }
+    .certifications-heading {
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.88;
+      letter-spacing: -0.025em;
+      font-size: clamp(2.6rem, 7vw, 5.8rem);
+      margin-bottom: 36px;
+    }
+    .certifications-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .certification-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px;
+      border-radius: 20px;
+      background: #F4F6F8;
+      border: 1px solid rgba(12, 12, 12, 0.08);
+    }
+    .certification-card h3 {
+      font-size: 1.05rem;
+      font-weight: 650;
+      line-height: 1.3;
+      margin-bottom: 5px;
+    }
+    .certification-card p {
+      font-size: 0.9rem;
+      font-weight: 300;
+      line-height: 1.5;
+      color: rgba(12, 12, 12, 0.68);
+    }
+    .certification-date {
+      flex-shrink: 0;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: #0C0C0C;
+      color: #FFFFFF;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    @media (min-width: 760px) {
+      .certifications-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 639px) {
+      .certifications-section { padding: 0 18px 88px; }
+      .certifications-heading { font-size: clamp(2.45rem, 12vw, 3.6rem); margin-bottom: 28px; }
+      .certification-card { padding: 18px; gap: 12px; border-radius: 18px; }
+      .certification-card h3 { font-size: 1rem; }
+      .certification-date { font-size: 0.62rem; padding: 5px 9px; }
+    }
+
     /* ===== PROJECTS SECTION (DARK STICKY STACK) ===== */
     .projects-section {
       position: relative;
@@ -1349,6 +1424,46 @@
         <div class="stack-card">
           <h3>Active Focus</h3>
           <p>Strengthening business metrics, SQL, Python, Excel reporting, and data-analyst interview preparation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="certifications-section" id="certifications">
+      <div class="certifications-inner">
+        <div class="fade-in" style="--fade-y: 36px;" data-delay="0">
+          <p class="certifications-eyebrow">Verified Learning</p>
+          <h2 class="certifications-heading">Certifications</h2>
+        </div>
+        <div class="certifications-grid">
+          <article class="certification-card fade-in" data-delay="0">
+            <div>
+              <h3>Deloitte Australia — Data Analytics Job Simulation</h3>
+              <p>Forage · Data analysis, dashboards, and business problem-solving</p>
+            </div>
+            <span class="certification-date">Jan 2026</span>
+          </article>
+          <article class="certification-card fade-in" data-delay="60">
+            <div>
+              <h3>Data Labeling Job Simulation</h3>
+              <p>Forage · AI data labelling and quality review</p>
+            </div>
+            <span class="certification-date">Jan 2026</span>
+          </article>
+          <article class="certification-card fade-in" data-delay="120">
+            <div>
+              <h3>IBM SQL</h3>
+              <p>IBM · SQL querying for data analysis</p>
+            </div>
+            <span class="certification-date">Sep 2024</span>
+          </article>
+          <article class="certification-card fade-in" data-delay="180">
+            <div>
+              <h3>IBM Python for Data Science</h3>
+              <p>IBM · Python foundations for data work</p>
+            </div>
+            <span class="certification-date">Jul 2023</span>
+          </article>
         </div>
       </div>
     </section>
